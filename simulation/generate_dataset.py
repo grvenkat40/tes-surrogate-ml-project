@@ -4,18 +4,18 @@ import sys
 import os
 import time
 sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
-from simulation.tes_simulator import TES_Simulator # Adjust import path as needed
+from simulation.tes_simulator import TES_Simulator 
 
 def generate_random_params():
     return {
         # Operating Conditions (Inputs)
-        "inlet_temperature": np.random.uniform(55, 85),     # deg C
-        "mass_flow_rate": np.random.uniform(0.01, 0.05),    # kg/s
-        "initial_pcm_temperature": np.random.uniform(20, 30), # deg C
+        "inlet_temperature": np.random.uniform(55, 85),    
+        "mass_flow_rate": np.random.uniform(0.01, 0.05),  
+        "initial_pcm_temperature": np.random.uniform(20, 30),
         
         # Design Parameters (Inputs)
-        "tank_height": np.random.uniform(0.3, 0.8),         # meters
-        "tank_diameter": np.random.uniform(0.1, 0.3),       # meters
+        "tank_height": np.random.uniform(0.3, 0.8),         
+        "tank_diameter": np.random.uniform(0.1, 0.3),       
         
         # PCM Properties (Constants usually, but good to vary slightly for robustness)
         "pcm_density": 800,
